@@ -1,0 +1,13 @@
+# Build
+/build/
+CMakeCache.txt
+CMakeFiles/
+*.obj
+*.pdb
+*.exe
+*.dll
+*.lib
+*.exp
+
+# VSCode
+.vscode/
